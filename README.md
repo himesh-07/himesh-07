@@ -1,3 +1,9 @@
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=8,1,20&height=200&section=header&text=Himesh%20Thakur&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20and%20ML%20Engineer%20%7C%20Python%20Developer%20%7C%20Generative%20AI%20Enthusiast&descAlignY=58&descSize=17" width="100%" alt="Himesh Thakur , AI and ML Engineer"/>
+</p>
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Building+AI-powered+applications;Exploring+Generative+AI;Always+learning+and+building" alt="Building AI-powered applications"/>
+</p>
 # 💫 About Me:
 I'm a 5th-semester, Computer Science Student With a Strong Passion For Web Development. Over a Development I Have Skill in Python libraries such as Numpy, Panda . Currently Expanding My Skills in Frontend And Backend Technologies To Become a Full Stack Developer , And Make Foundation in AIML , DEEP LEARNING, Currently I doing internship at Spearmint Technologies  . this is small Foundation of make  Career Better And Strong .
 
@@ -22,3 +28,4 @@ I'm a 5th-semester, Computer Science Student With a Strong Passion For Web Devel
 [![](https://komarev.com/ghpvc/?username=himesh-07&icon=7)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
