@@ -27,5 +27,5 @@ I'm a 5th-semester, Computer Science Student With a Strong Passion For Web Devel
 ---
 [![](https://komarev.com/ghpvc/?username=himesh-07&icon=8)](https://visitcount.itsvg.in)<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=8,1,20&height=110&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=8,1,20&height=100&section=footer" width="100%" alt=""/>
 </p>
