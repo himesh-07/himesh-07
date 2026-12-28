@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Building+AI-powered+applications;Exploring+Generative+AI;Always+learning+and+building" alt="Building AI-powered applications"/>
 </p>
 # 💫 About Me:
-I'm a 5th-semester, Computer Science Student With a Strong Passion For Web Development. Over a Development I Have Skill in Python libraries such as Numpy, Panda . Currently Expanding My Skills in Frontend And Backend Technologies To Become a Full Stack Developer , And Make Foundation in AIML , DEEP LEARNING, Currently I doing internship at Spearmint Technologies  . this is small Foundation of make  Career Better And Strong .
+I'm a 5th-semester, Computer Science Student With a Strong Passion For Web Development. Over a Development I Have Skill in Python libraries such as Numpy, Panda . Currently Expanding My Skills in Frontend And Backend Technologies To Become a Full Stack Developer , And make Foundation in AIML , DEEP LEARNING, Currently I doing internship at Spearmint Technologies  . this is small Foundation of make  Career Better And Strong .
 
 
 ## 🌐 Socials:
